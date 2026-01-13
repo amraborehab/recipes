@@ -14,7 +14,7 @@ export default function Footer() {
         </div>
         <hr />
         <p>
-          © 2025 <a href="https://www.facebook.com/EINagy">Amr Aborehab™</a>. All
+          © 2025 <a href="https://www.facebook.com/amr.aborehab1219">Amr Aborehab™</a>. All
           Rights Reserved.
         </p>
       </div>
